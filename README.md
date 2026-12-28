@@ -1,6 +1,6 @@
 # Perch
 
-Birds for your desktop: magpies, jays, pigeons, long-tailed tits, waxwings, owls, a cormorant, ravens and bearded vultures. They sit on your windows, fly from screen to screen and like to be stroked. On Windows 11 Perch can also bring its own taskbar, clock, recycle bin, polaroids, disks and temperatures. On a Mac it has the birds.
+Birds for your desktop: magpies, jays, pigeons, long-tailed tits, waxwings, owls, a cormorant, ravens, bearded vultures, ospreys that dive for fish and scarlet macaws that say hello. They sit on your windows, fly from screen to screen and like to be stroked. On Windows 11 Perch can also bring its own taskbar, clock, recycle bin, polaroids, disks and temperatures. On a Mac it has the birds.
 
 **Download:** open [the newest version](../../releases/latest).
 
@@ -20,7 +20,7 @@ New versions appear in the settings of Perch, one button updates it.
 
 ---
 
-Linnud sinu töölauale. **Laadi alla:** ava [uusim versioon](../../releases/latest).
+Linnud sinu töölauale: harakad, pasknäärid, tuvid, sabatihased, siidisabad, kakud, kormoran, rongad, habekotkad, kala järele sukelduvad kalakotkad ja puna-aarad, kes ütlevad tere. **Laadi alla:** ava [uusim versioon](../../releases/latest).
 
 **Windows 11:** võta `Perch.zip`, paki kogu kaust lahti kohta, kuhu see võib jääda, ja ava `Perch.exe`. Kui Windows hoiatab, vajuta „More info“ ja „Run anyway“.
 
