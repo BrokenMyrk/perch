@@ -1,6 +1,6 @@
 # Perch
 
-Birds for your desktop: magpies, jays, pigeons, long-tailed tits, waxwings, owls, a cormorant, ravens, bearded vultures, ospreys that dive for fish and scarlet macaws that say hello. They sit on your windows, fly from screen to screen and like to be stroked. On Windows 11 Perch can also bring its own taskbar, clock, recycle bin, polaroids, disks and temperatures. On a Mac it has the birds.
+Birds for your desktop: magpies, jays, pigeons, long-tailed tits, waxwings, owls, a cormorant, ravens, bearded vultures, ospreys that dive for fish and scarlet macaws that say hello. They sit on your windows, fly from screen to screen and like to be stroked. On Windows 11 Perch can also bring its own taskbar, clock, recycle bin, polaroids, disks and temperatures. On a Mac it has the birds and the polaroids.
 
 **Download:** open [the newest version](../../releases/latest).
 
@@ -24,6 +24,6 @@ Linnud sinu töölauale: harakad, pasknäärid, tuvid, sabatihased, siidisabad, 
 
 **Windows 11:** võta `Perch.zip`, paki kogu kaust lahti kohta, kuhu see võib jääda, ja ava `Perch.exe`. Kui Windows hoiatab, vajuta „More info“ ja „Run anyway“.
 
-**Mac, Apple'i kiip (M1 või uuem), ainult linnud:** võta `Perch-Mac-Apple.zip`, paki lahti ja lohista Perch kausta Applications. Ava Perch, vajuta hoiatuse juures „Done“. Ava siis System Settings > Privacy & Security, keri alla ja vajuta Perchi juures „Open Anyway“. Seda on vaja ainult üks kord. Maci versioon on uus ja alles proovimisel.
+**Mac, Apple'i kiip (M1 või uuem), linnud ja polaroidid:** võta `Perch-Mac-Apple.zip`, paki lahti ja lohista Perch kausta Applications. Ava Perch, vajuta hoiatuse juures „Done“. Ava siis System Settings > Privacy & Security, keri alla ja vajuta Perchi juures „Open Anyway“. Seda on vaja ainult üks kord. Maci versioon on uus ja alles proovimisel.
 
 Uuendused leiad Perchi seadetest.
